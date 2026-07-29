@@ -1,4 +1,4 @@
-# Privacy Policy — Lindsey Prentice Apps
+# Privacy Policy
 
 **Last updated: June 2026**
 
